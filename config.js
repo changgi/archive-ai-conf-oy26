@@ -208,8 +208,8 @@ window.OY_CONF_SITE = {
       "time": "휴식",
       "sub": "10분",
       "all": {
-       "title": "휴식",
-       "by": "10분 — 인터미션"
+       "title": "인터미션",
+       "by": "휴식 10분"
       }
      }
     ]
