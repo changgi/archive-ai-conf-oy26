@@ -10,7 +10,7 @@ window.OY_CONF_SITE = {
   "ogTitle": "define:LECTURE — 송창기 기록관리 AI 특강·세미나",
   "ogDescription": "120분 편성을 3트랙 타임테이블로 — FIU 특강 53장·50명·81점, 핸즈온 랩, 라이브 Q&A.",
   "ogFoot": "define:LECTURE · AI FOUNDATION · RECORDS & HARNESS · LIVE PRACTICE",
-  "baseUrl": "https://changgi.github.io/archive-ai-conf-oy26/"
+  "baseUrl": "https://oy-lecture.archives.ai.kr/"
  },
  "theme": {
   "dark": "#1C1B1B",
