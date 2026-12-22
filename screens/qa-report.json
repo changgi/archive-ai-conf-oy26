@@ -1,6 +1,10 @@
 {
   "desktop": {
     "title": "define:LECTURE — 송창기 기록관리 AI 특강·세미나",
+    "canonical": "https://oy-lecture.archives.ai.kr/",
+    "ogUrl": "https://oy-lecture.archives.ai.kr/",
+    "ogImage": "https://oy-lecture.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-lecture.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 1440,
@@ -30,10 +34,14 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/archive-ai-conf-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-lecture.archives.ai.kr/"
   },
   "mobile": {
     "title": "define:LECTURE — 송창기 기록관리 AI 특강·세미나",
+    "canonical": "https://oy-lecture.archives.ai.kr/",
+    "ogUrl": "https://oy-lecture.archives.ai.kr/",
+    "ogImage": "https://oy-lecture.archives.ai.kr/og.png",
+    "jsonLdUrl": "https://oy-lecture.archives.ai.kr/",
     "h1": 1,
     "h2": 6,
     "sw": 390,
@@ -63,6 +71,6 @@
     "trackModalOpen": true,
     "floorSwitch": true,
     "faqOpen": true,
-    "copyStatus": "링크를 복사했습니다 — https://changgi.github.io/archive-ai-conf-oy26/"
+    "copyStatus": "링크를 복사했습니다 — https://oy-lecture.archives.ai.kr/"
   }
 }
